@@ -20,8 +20,9 @@ Uncaught (in promise) DOMException: Failed to update a ServiceWorker for scope (
 
 ![파일구조](https://user-images.githubusercontent.com/40045979/215396392-39415518-f05f-4f70-ad7e-c8df16128d34.png)
 
-공식문서 안내에 따라 `public/`경로에 mockServiceWorker.js 파일이 생성하였으나 경로를 찾지 못했다.
-`package.json`파일에서 custom된 homepage property 사용으로 인한 문제로 보여짐.  
+공식문서 안내에 따라 `public/`경로에 mockServiceWorker.js 파일이 생성하였으나 경로를 찾지 못했다.  
+`package.json`파일에서 custom된 homepage property 사용으로 인한 문제로 보여짐. 
+[참고: 공식문서 broswer trobleshooting](https://mswjs.io/docs/getting-started/integrate/browser#using-homepage-property-in-packagejson)
 
 ### 해결
-root 경로에 `.env` 파일을 만들고 PUBLIC_URL="http://localhost:3000/"을 설정해주는 것으로 해결
+root 경로에 `.env` 파일을 만들고 PUBLIC_URL="http://localhost:3000/" 을 설정해주는 것으로 해결
